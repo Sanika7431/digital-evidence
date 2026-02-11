@@ -1,0 +1,221 @@
+/* Banner section */
+.banner-area {
+    background: url('../img/header1.webp') center/cover no-repeat;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    top:0; left:0; width:100%; height:100%;
+    background: rgba(0,0,0,0.4);
+}
+
+.banner-title {
+    color: white;
+    font-family: 'Times New Roman', serif;
+    font-size: 60px;
+    text-shadow: 1px 1px 2px black, 0 0 45px green, 0 0 45px darkgreen;
+}
+
+/* CSS-only modal */
+.modal-toggle {
+    display: none;
+}
+
+.modal {
+    position: fixed;
+    top:0; left:0; width:100%; height:100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+/* Show modal when checkbox is checked */
+#officer-toggle:checked ~ .modal:nth-of-type(1),
+#admin-toggle:checked ~ .modal:nth-of-type(2) {
+    display: flex;
+}
+
+/* ------------------------------------------------------------- */
+/* ===== TOP HEADER ===== */
+.top-header {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.top-header img {
+    height: 80px;
+    margin: 0 10px;
+}
+
+.top-header h6 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    margin-bottom: 20px;
+}
+
+/* ===== CAROUSEL ===== */
+#bannerCarousel {
+    overflow: hidden;
+}
+
+.carousel-inner,
+.carousel-item,
+.carousel-inner img {
+    height: 400px; /* fixed height, avoid blur */
+    object-fit: cover; /* crop image neatly */
+}
+
+.carousel-caption {
+    display: none; /* hide caption */
+}
+
+/* ===== MAIN CONTENT ===== */
+.text-center h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.text-center p {
+    font-size: 1.1rem;
+}
+
+/* ===== LOGIN CARDS ===== */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .top-header img {
+        height: 60px;
+    }
+    .top-header h6 {
+        font-size: 1.2rem;
+    }
+    .carousel-inner,
+    .carousel-item,
+    .carousel-inner img {
+        height: 400px;
+    }
+    .card {
+        margin: 10px;
+    }
+    .text-center h3 {
+        font-size: 1.5rem;
+    }
+    .text-center p {
+        font-size: 1rem;
+    }
+}
+
+
+/* -------------------------------------------------------------- */
+
+/*Start  css for officer_home.php */
+/* officerhome.css */
+
+/* Body and container styling */
+body {
+    background-color: #f4f6f9; /* light gray */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container adjustments */
+.container {
+    max-width: 1000px;
+}
+
+/* Welcome heading */
+.container h1 {
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Horizontal line styling */
+hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+/* Officer buttons styling */
+.row .btn {
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Hover effect for buttons */
+.row .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Logout button styling */
+a.btn-danger {
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .row .btn {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .container h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* End css for officer_home.php */
