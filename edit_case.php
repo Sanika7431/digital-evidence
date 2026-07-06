@@ -105,6 +105,15 @@ $officer_result = mysqli_query($con, $officer_query);
                         <option value="Financial Fraud" <?php if($case_data['case_type'] == 'Financial Fraud') echo 'selected'; ?>>Financial Fraud</option>
                         <option value="Narcotics" <?php if($case_data['case_type'] == 'Narcotics') echo 'selected'; ?>>Narcotics</option>
                         <option value="Theft" <?php if($case_data['case_type'] == 'Theft') echo 'selected'; ?>>Theft</option>
+                        <option value="Violent" <?php if($case_data['case_type'] == 'Violent') echo 'selected'; ?>>Violent</option>
+                        <option value="Drug" <?php if($case_data['case_type'] == 'Drug') echo 'selected'; ?>>Drug</option>
+                        <option value="kidnapping" <?php if($case_data['case_type'] == 'Kidnapping') echo 'selected'; ?>>Kidnapping</option>
+                        <option value="Sexual" <?php if($case_data['case_type'] == 'Sexual') echo 'selected'; ?>>Sexual</option>
+                        <option value="Terrorism" <?php if($case_data['case_type'] == 'Terrorism') echo 'selected'; ?>>Terrorism</option>
+                        <option value="Traffic" <?php if($case_data['case_type'] == 'Traffic') echo 'selected'; ?>>Traffic</option>
+                        <option value="Corruption" <?php if($case_data['case_type'] == 'Curruption') echo 'selected'; ?>>Corruption</option>
+                        <option value="Environmental" <?php if($case_data['case_type'] == 'Environmental') echo 'selected'; ?>>Environmental</option>
+                        <option value="Weapons" <?php if($case_data['case_type'] == 'weapons') echo 'selected'; ?>>Weapons</option>
                     </select>
                 </div>
             </div>

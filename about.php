@@ -44,8 +44,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="admin_login.php">Admin Login</a></li>
-                <li class="nav-item"><a class="nav-link" href="officer_login.php">Officer Login</a></li>
+                
                 <li class="nav-item"><a class="nav-link active" href="about.php">About Us</a></li>
             </ul>
         </div>
